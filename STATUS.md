@@ -1,9 +1,23 @@
-# RUM 상태 안내
+# RUM 검수판
 
-**[현재 상태는 review/hae-chief의 STATUS.md에서 확인한다.](https://github.com/hibi89/RUM/blob/review/hae-chief/STATUS.md)**
+**2026-12-29 KST　|　RUM-0001　|　기초 대조 완료 · 후속 근거 대기**
 
-`main`과 두 근거 브랜치의 이 파일은 안내용이다. 운영 상태와 사건별 판정을 여러 곳에 복사하지 않는다.
+**이번 결론**　해총은 연구 진행과 사업 목표를 구분해 기록했다. 장기 운용·본인 기여·고객 성과를 확인할 증거는 아직 제한적이다. 이번 대조로 창립자에게 새로 요청할 결정은 없다.
 
-오프라인 사본에 모든 브랜치가 있다면 `git show review/hae-chief:STATUS.md`로 읽을 수 있다. 원격 추적 브랜치만 있으면 `git show origin/review/hae-chief:STATUS.md`를 쓴다. 사본 기준일 이후 변경은 미확인으로 표시한다.
+[사건 기록](reviews/RUM-0001.md) · [다음 담당자 인계](HANDOFF.md) · [현재 해총 인계판](https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md) · [RUM 시작점](https://github.com/hibi89/RUM)
 
-초기 생성 근거는 [이전 상태](https://github.com/hibi89/RUM/blob/ba54b23b975993ecda4ad0d3842bcb530e6facac/STATUS.md)와 [생성 정보](.haechong-provisioner.json)에 있다. 자동 검수 작업, 유료 연동, 배포는 설정하지 않았다.
+| 확인한 항목 | 기준판에서의 상태 | 다시 확인할 조건 |
+|---|---|---|
+| 해총 건의 처리 | 건의 4건, 답변 파일 2건, 미답변 2건. 결정함 등록 0건 | 답변·보완·결정 파일이 달라질 때 |
+| 개인 ICMA | 합성 실험과 결정 이력 확인. 개인 기여와 장기 실기기 운영은 별도 | 새 판단 주체 근거 또는 실제 회차 기록이 생길 때 |
+| 사업 014 | 가상 4행 중 검토 후보 1행과 보류 3행. 실거래 미확인 | 첫 검토본·거래 근거 또는 투자 판단 변경 시 |
+
+**바로 다음 한 건**　해총의 최신 `hae-chief`와 [기준판 b0b0e5048](https://github.com/hibi89/hackathon-command-center-2026/tree/b0b0e50486ba19a482ba1d99b2cc4b6149698fcb/chief)을 비교한다. 두 건의 답변과 그 뒤의 보완을 먼저 살핀다. 작성에 관여한 제안의 타당성 판정은 회피한다.
+
+## 사건 목록
+
+| ID | 범위 | 최종 대조일 | 재개 조건 |
+|---|---|---|---|
+| [RUM-0001](reviews/RUM-0001.md) | 해총 투트랙 근거와 건의 상태 | 2026-12-29 | 원본 판단이나 증거 변경 |
+
+다른 방에서 읽을 때는 위 날짜와 새 원격 상태를 구분한다. 이 문서는 자동 갱신되지 않는다.

@@ -1,16 +1,22 @@
-# RUM 인계 안내
+# RUM · 다음 검수자에게
 
-**해총은 운영을 총괄하고 RUM은 그 판단의 근거를 독립적으로 확인한다.** 새 방에서는 이 역할을 유지한다. 검수 대상은 해총의 결정, 보고, 우선순위, 승인 경계다.
+[현재 상태](STATUS.md) · [첫 사건](reviews/RUM-0001.md) · [운영 기준](https://github.com/hibi89/RUM/blob/main/AGENTS.md)
 
-1. [현재 인계](https://github.com/hibi89/RUM/blob/review/hae-chief/HANDOFF.md)에서 지난번에 멈춘 이유를 읽는다.
-2. [검수판](https://github.com/hibi89/RUM/blob/review/hae-chief/STATUS.md)의 기준판과 [해총 인계판](https://github.com/hibi89/hackathon-command-center-2026/blob/hae-chief/chief/NOW.md)의 현재 원격을 대조한다.
-3. 개인과 사업의 구체적인 근거는 해당 브랜치에서 확인한다. 각 기록의 검수 날짜와 현재 접속일을 구별한다.
-4. 새 증거가 없으면 무엇을 기다리는지만 말한다. 새 근거가 있으면 [절차](docs/REVIEW.md)에 따라 대조한다.
+창립자는 해총에 최종 운영 총괄을 맡겼다. RUM은 해총의 판단에 대한 독립 검수 창구다. 이번 회차는 RUM 설립과 첫 문서 대조까지 진행했다. 검수자에게 해총의 업무 배정권이나 창립자의 승인권은 없다.
 
-이 파일은 재개 경로를 안내한다. 진행 상태는 `review/hae-chief`에서만 갱신한다. GitHub를 읽을 수 없을 때는 확인 가능한 사본의 날짜와 확인하지 못한 범위를 구분한다.
+## 다음 접속에서
 
-## GitHub 생성 경로 · 2026-12-29 KST
+1. 최신 RUM `main` 지침과 `review/hae-chief` 검수판을 읽는다. [해총의 현재 HEAD](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief)와 사건 기록의 마지막 기준을 대조한다.
+2. [건의함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/inbox)과 [답변함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/answers), [결정함](https://github.com/hibi89/hackathon-command-center-2026/tree/hae-chief/chief/decisions)을 비교한다. 같은 파일명의 답변이 있어도 뒤에 붙은 반례를 확인한다.
+3. 변경된 판단에 해당하는 직접 근거만 다시 읽는다. 이전 반례와 모순이 있으면 가장 중대한 한 건부터 보고한다. 근거 저장소에 접근할 수 없으면 마지막 판본과 확인 불가 범위를 명시한다.
+4. 기록 요청이 있을 때만 근거와 결론을 갱신한다. RUM 자체 커밋 SHA는 원격 재조회로 확인한다. 사건 문서에는 검수 대상의 SHA를 적는다.
 
-[생성 요청](https://github.com/hibi89/hackathon-command-center-2026/blob/35e3b9505c86d0105bf92fed5d3dc4215a93ee5b/requests/repo_provisioner/rum-20261229-01.json) → [해총 Actions 실행](https://github.com/hibi89/hackathon-command-center-2026/actions/runs/52498750372) → [최초 인계판](https://github.com/hibi89/RUM/blob/ba54b23b975993ecda4ad0d3842bcb530e6facac/HANDOFF.md) 순서로 확인할 수 있다. 기본 브랜치는 `main`이다. RUM의 고유 이름과 검수 기록은 이 저장소에 유지한다.
+## 작성 관여 고지
 
-나중에 저장소를 새로 만들어 달라는 **별도 요청**을 받으면 브라우저 로그인에 앞서 해총의 `kmong-productization` 최신 [생성 안내](https://github.com/hibi89/hackathon-command-center-2026/blob/kmong-productization/tools/repo_provisioner/README.md)를 확인한다. 공개 범위와 계정, 기존 저장소 여부, 실행 단계와 원격 생성 결과를 각각 확인한다. RUM에 대한 생성 요청은 이미 처리했으므로 중복 등록하지 않는다.
+첫 기록을 정리한 Codex는 해총 건의 중 연구 자율성과 변경 취합 두 건을 작성했다. 따라서 이번 기록에서 두 건의 **파일 존재와 답변 유무만** 대조했다. 다른 담당자가 검수할 때에도 실제 작성·실행 관여를 확인한다.
+
+## 한 줄 재개문
+
+> RUM으로 이어가. 최신 원격과 RUM-0001의 차이를 먼저 확인해. 내 결정이 필요한 일과 다음 검수 한 건만 짧게 알려줘. 변경은 하지 마.
+
+[GitHub 생성과 재개 안내](https://github.com/hibi89/RUM/blob/main/HANDOFF.md) · [검수 기록 기준](https://github.com/hibi89/RUM/blob/main/REQUIREMENTS.md)
