@@ -1,0 +1,12 @@
+{
+  "policy_branch": "kmong-productization",
+  "policy_repo": "hibi89/hackathon-command-center-2026",
+  "policy_sha": "35e3b9505c86d0105bf92fed5d3dc4215a93ee5b",
+  "product_implementation": "NOT_STARTED",
+  "product_verification": "UNASSESSED",
+  "project": "RUM | 해총의 의사결정과 근거를 독립적으로 검수하고 기록하는 공간",
+  "repository": "hibi89/RUM",
+  "request_id": "rum-20261229-01",
+  "schema_version": 1,
+  "visibility": "public"
+}
